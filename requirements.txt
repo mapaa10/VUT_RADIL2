@@ -1,3 +1,3 @@
 streamlit
-mistralai
-qdrant-client
+mistralai==1.1.0
+Qdrant-client
